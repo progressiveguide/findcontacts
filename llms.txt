@@ -1,0 +1,20 @@
+# Progressive Guide
+
+> Independent reference for Progressive insurance billing, contacts and claims
+> routing. Figures verified 7 December 2026.
+
+Billing line: 1 (833) 421-6218 (24h automated, live reps in business hours).
+Seven payment methods documented with fees, posting times and troubleshooting.
+
+## Core
+
+- [Payment methods](/findcontacts/): all seven routes compared, with fixes
+- [Contact directory](/findcontacts/contact/): department lines and hours
+- [Claims](/findcontacts/claims/): first-notice and status routing
+- [Author and methodology](/findcontacts/author/)
+
+## Notes
+
+- Same-day posting applies to online, app, phone and agent payments only.
+- No convenience fee for card payments.
+- Not affiliated with Progressive Casualty Insurance Company.
