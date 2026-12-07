@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /404.html
+Disallow: /*.json$
 
 User-agent: Googlebot
 Allow: /
@@ -23,4 +24,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://progressiveguide.github.io/findcontacts/sitemap.xml
+Sitemap: https://progressiveguide.github.io/sitemap-index.xml
